@@ -2,6 +2,9 @@ Welcome to the DMPTool wiki!
 
 
 Notes on creating translations:
+* Do not translate any text contained in the `%{}` markup. They act as placeholders for variables defined elsewhere in the system. For example `%{organisation_name}` or `%{username}`
+
+Steps to translate:
 1. Fork this repository and create a new branch for your translations (e.g. ja-translations)
 2. Run the rake task to ensure that all of the most recent translatable text is identified `bundle exec rake gettext:find`
 3. Run the rake task to add your language if it does not already exist in 'config/locale/': `bundle exec rake gettext:add_language[ja]`. (Use the correct ISO-639 language code and include the regional identifier if necessary. For example 'en-US' instead of 'en')
