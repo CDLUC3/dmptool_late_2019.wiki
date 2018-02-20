@@ -2,6 +2,6 @@
 
 ## [Help for Administrators](Help-for-Administrators)
 
-## [Help for Developers](Help-for-Developers)
+## [Developer Guide](Developer-Guide)
 
 ## [Go to the DMPTool](http://dmptool.org) 
