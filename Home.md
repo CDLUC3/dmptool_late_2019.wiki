@@ -4,4 +4,6 @@
 
 ## [Developer Guide](Developer-Guide)
 
+## [DMPTool Steering Committee](DMPTool-Steering-Committee)
+
 ## [Go to the DMPTool](http://dmptool.org) 
