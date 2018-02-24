@@ -13,3 +13,7 @@ A "template" is a set of questions (i.e., requirements) that form the basis of a
 ### [Customizing funder templates](customizing-funder-templates)
 
 ### [Creating templates](creating-templates)
+
+***
+
+### [Glossary of Terms](glossary)
