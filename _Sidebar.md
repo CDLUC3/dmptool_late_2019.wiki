@@ -1,8 +1,7 @@
 #Table of contents
+- [Help for Administrators](https://github.com/cdluc3/dmp/wiki/Help-for-Administrators)
 
-- [Help for Administrators](#help-for-administrators)
-
-- [Developer Guide](#developer-guide)
-    - [Translations](#translations)
-- [DMPTool Steering Committee](#dmptool-steering-committee)
-    - [Meeting Agendas](#meeting-agendas)
+- [Developer Guide](https://github.com/cdluc3/dmp/wiki/Developer-Guide)
+    - [Translations](https://github.com/cdluc3/dmp/wiki/translations)
+- [Steering Committee](https://github.com/cdluc3/dmp/wiki/DMPTool-Steering-Committee)
+    - [Meeting Agendas](https://github.com/cdluc3/dmp/wiki/meeting-agendas)
