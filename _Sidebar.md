@@ -7,6 +7,7 @@
 3. [Customizing funder templates](https://github.com/cdluc3/dmp/wiki/customizing-funder-templates)   
 4. [Creating templates](https://github.com/cdluc3/dmp/wiki/creating-templates)      
 5. [Themes](https://github.com/cdluc3/dmp/wiki/themes)
+    - [Funder template themes](https://github.com/cdluc3/dmp/wiki/funder-template-themes)
 6. [Glossary](https://github.com/cdluc3/dmp/wiki/glossary)
 
 [Developer guide](https://github.com/cdluc3/dmp/wiki/Developer-Guide)   
