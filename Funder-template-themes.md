@@ -9,6 +9,8 @@ A comprehensive inventory of funder template themes is coming soon. For now, the
 | 4 |  Policies for re-use, re-distribution, derivatives | Data sharing, Ethics & privacy, Intellectual property rights, Related policies, Storage & security |
 | 5 |  Plans for archiving and preservation |	Preservation, Budget, Data repository |
 
+***
+
 ### Department of Energy (DOE): Generic
 | **Section no.** | **Section** |  **Theme** |
 | --- | --- | --- |
@@ -16,6 +18,8 @@ A comprehensive inventory of funder template themes is coming soon. For now, the
 | 2 | Data used in publications | Data sharing |
 | 3 | Data management resources | Data repository, Data volume
 | 4 | Confidentiality, security, rights | Ethics & privacy, Intellectual property rights, Storage & security, Related policies |
+
+***
 
 ### National Institutes of Health (NIH): Generic
 | **Section no.** | **Section** |  **Theme** |
