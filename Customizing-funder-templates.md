@@ -14,6 +14,6 @@ There are two kinds of question-level customizations:
 ![Customizations editor](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/add-customizations-2.png?raw=true)
 
 ### Add section
-You can also create additional sections with questions that will appear at the end of a funder template. Click the "Add section" button below the funder questions.
+You can also create additional sections with questions that will appear at the end of a funder template. Click the "Add section" button below the funder questions. When you are finished customizing, do not forget to publish your customizations by selecting "Publish" from the Actions menu next to the customized template.
 
 ![Add section](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/add-section.png?raw=true)
