@@ -1,4 +1,4 @@
-If you want to provide guidance for a specific funder template (e.g. if you have specific instructions for applicants to NIH for example), you can do so under "Templates" in the Admin features drop-down menu. There you will see two tabs: 1) Own templates and 2) Customizable templates. 
+If you want to provide guidance for a specific funder template (e.g. if you have specific instructions for applicants to DOE), you can do so under "Templates" in the Admin features drop-down menu. There you will see two tabs: 1) Own templates and 2) Customizable templates. 
 
 ![Customizable templates](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/customizable-templates.png?raw=true)
 
