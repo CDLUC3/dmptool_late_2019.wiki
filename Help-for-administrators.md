@@ -16,4 +16,5 @@ A "template" is a set of questions (i.e., requirements) that form the basis of a
 
 ***
 
-### [Glossary of Terms](glossary)
+### [Glossary of terms](glossary)
+### [Themes](themes)
