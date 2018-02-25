@@ -10,25 +10,25 @@
 
 Select "Templates" from the Admin features dropdown menu. If you want to create an organizational template for a Data Management Plan, click the "Create template" button. You can create multiple templates depending on your local needs. Organizational template(s) will be presented to users within your organization (or other researchers who choose your organization in the create plan wizard) when they check the box on the create plan wizard "No funder associated with this plan." If you want to add questions to funder templates use the "Customize template" options in the second tab (and see instructions for [Customizing funder templates](customizing-funder-templates).
 
-![Create-template](https://github.com/CDLUC3/dmp/blob/development/docs/screenshots/create-a-template.png?raw=true)
+![Create-template](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/create-a-template.png?raw=true)
 
 Template details: Enter a title for the template and optional description. We recommend not using "template" in the title as this will result in redundant use of the term where automated messages appear throughout the DMPTool.
 
-![Template details](https://github.com/CDLUC3/dmp/blob/development/docs/screenshots/create-template-details-1.png?raw=true)
+![Template details](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/create-template-details-1.png?raw=true)
 
 ***
 ### Add phase(s)
 
 After saving your template details, click the second tab to "Add new phase." Most templates only have a single phase; if this is the case, we recommend using the title "Data Management Plan." Multi-phase templates are useful if a data management plan is required at different stages of a project (e.g., before a project begins; after data have been collected and deposited in a repository).
 
-![Add phase](https://github.com/CDLUC3/dmp/blob/development/docs/screenshots/create-template-add-phase-2.png?raw=true)
+![Add phase](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/create-template-add-phase-2.png?raw=true)
 
 ***
 ### Add section(s)
 
 Once you have created a phase, you must add at least one section by clicking the "Add section" button in the lower right. Most funder templates are designed to have one section for each question. Alternatively you can group all of the questions under a single section. Sections are useful for organizing related questions (e.g., multiple questions about ethics policies); the overall structure of your template is up to you. 
 
-![Add section](https://github.com/CDLUC3/dmp/blob/development/docs/screenshots/create-template-add-section-button-3.png?raw=true)
+![Add section](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/create-template-add-section-button-3.png?raw=true)
 
 ***
 ### Add question(s)
@@ -40,13 +40,13 @@ After creating a section, you will see a button on the lower right to "Add quest
 4. Provide additional guidance text and links (these will appear in the right-hand panel beside each question)
 5. Select one or more themes
 
-![Add question button](https://github.com/CDLUC3/dmp/blob/development/docs/screenshots/create-template-add-section-4.png?raw=true)
+![Add question button](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/create-template-add-section-4.png?raw=true)
 
-![Add question](https://github.com/CDLUC3/dmp/blob/development/docs/screenshots/create-template-add-question-5.png?raw=true)
+![Add question](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/create-template-add-question-5.png?raw=true)
 
 ***
 ### Publish your template
 
 While editing the template you can click the "Preview" button in the upper right of the phase area to see how it would appear to researchers. When you are satisfied with your template, the final step is to publish it. Click "View all templates" to return to the main Templates list. Select "Publish" or "Publish changes" from the Actions menu next to the appropriate template. Now your template will be available to users from your organization. You can make changes to the template at any time; just note that this will create a new version that you must publish for the changes to be reflected for users creating new plans.
 
-![Publish template](https://github.com/CDLUC3/dmp/blob/development/docs/screenshots/create-template-publish-6.png?raw=true)
+![Publish template](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/create-template-publish-6.png?raw=true)
