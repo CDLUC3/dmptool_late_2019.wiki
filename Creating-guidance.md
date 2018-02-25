@@ -9,6 +9,10 @@ There are [14 themes](https://github.com/cdluc3/dmp/wiki/themes) that represent 
 
 For example, most funder templates include a question about file formats. In the screenshot below, the UCSF guidance with the theme "Data format" would appear next to every question across all templates tagged with this theme. 
 
+### Select "Guidance" from the Admin features dropdown menu   
 ![Guidance](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/guidance.png)
+
+### Under the "Guidance list" click the button to "Create guidance"**   
+![Guidance themes](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/guidance-themes.png)
 
 If you do have a need to provide guidance for specific funders that would not be useful to a wider audience (e.g. if you have specific instructions for applicants to NIH for example), you can do so by adding guidance to a specific question when you edit your template (see [Customizing funder templates](https://github.com/cdluc3/dmp/wiki/customizing-funder-templates)).
