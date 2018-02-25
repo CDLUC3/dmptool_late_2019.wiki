@@ -2,8 +2,7 @@
 [**Enabling Shibboleth**](#enabling-shibboleth)   
 [**Granting administrator privileges**](#granting-administrator-privileges)   
 [**Customizing your institutional profile**](#customizing-your-institutional-profile)   
-[**Providing feedback on plans**](#providing-feedback-on-plans)   
-[**Usage information**](#usage-information)   
+[**Providing feedback on plans**](#providing-feedback-on-plans)      
 
 ***
 
@@ -47,11 +46,3 @@ The administrator contact email will also receive an email notification that a p
 
 ![Request feedback](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/request-feedback.png?raw=true)
 
-***
-
-### Usage information
-Select "Usage" from the Admin features dropdown menu. Use the filters to generate organizational usage statistics for a custom date range. The graphs display new users and plans for your organization over the past year. You can download a CSV report for each graph.
-
-Future enhancements include adding statistics for plans created per template and providing comprehensive CSV reports of organizational usage. We are open to any suggestions about what information is useful to you so please suggest additional enhancements via [GitHub Issues](https://github.com/CDLUC3/dmp/issues).
-
-![Usage statistics](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/usage.png?raw=true)
