@@ -30,6 +30,10 @@ To setup Shibboleth for your installation:
 
 5. Add the `debug: true` option to your Devise initializer. This will display the information your installation is receiving from the Shibboleth IdP. It is extremely useful for testing but should only be used in non-production environments as it halts the omni-auth login process.
 
+6. Make sure that Shibboleth SP, shibd, is running.
+
+7. Restart your application so that all of the new configuration information is available
+
 Example of `config/initializers/devise.rb` 
 ```ruby
 config.omniauth :shibboleth, {request_type: :header,
