@@ -3,13 +3,18 @@
 
 **Outreach**   
 **Post-launch feedback**   
+**Admin webinar for templates and guidance**
 
 **Roadmap MVP release**   
-* MVP release date and notes
+* MVP release date soon (TBD)
 * Translations (new and updated) pending
 * Communications
 
-**Machine-actionable DMPs**   
+**Machine-actionable DMPs** 
+- NSF EAGER grant planning: begins in earnest now  
+- 10 Simple Rules for Machine-Actionable DMPs (submitted to PLOS; [preprint here](https://zenodo.org/record/1172673#.WpWnLpOpnOY))
+- activedmps.org is live!
+- AGU Enabling Fair Data and RDA DMP sessions in Berlin (Common Standards, Exposing DMPs WGs)  
 
 ## 2018-01-31
 
