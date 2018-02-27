@@ -1,3 +1,7 @@
+## Overview
+
+The DMPTool (and DMPRoadmap in general) use the FastGettext gem for managing internationalization. Several of the gems however continue to use the standard Rails I18n system so their specific translations files continue to reside in the `config/locales/` directory.
+
 Notes on creating translations:
 * Do not translate any text contained in the `%{}` markup. They act as placeholders for variables defined elsewhere in the system. For example `%{organisation_name}` or `%{username}`
 
