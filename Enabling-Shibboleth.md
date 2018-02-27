@@ -4,12 +4,14 @@ Enabling Shibboleth will require coordination between your site administrators a
 We can not support the installation or configuration of your local Shibboleth SP or IdP. You will need to work with your local IT department to manage these applications.
 
 **Caveat:** DMPTool belongs to the [InCommon Federation](https://www.incommon.org/federation/) and its [Research and Scholarship](https://spaces.internet2.edu/display/InCFederation/Research+and+Scholarship+Attribute+Bundle). This affiliation guarantees that we receive the following metadata from participating institutions:
+* eppn (e.g. John.Doe-university.edu@university.edu)
+* mail (e.g. john.doe@university.edu)
 * Shib_Identity_Provider (e.g. urn:mace:incommon:university.edu)
+The following metadata is often provided, but not guaranteed. The system will use it when creating new accounts if available:
 * displayName (e.g. John Doe)
 * givenName (e.g. John)
 * sn (e.g. Doe)
-* eppn (e.g. John.Doe-university.edu@university.edu)
-* mail (e.g. john.doe@university.edu)
+
 
 ## How it Works
 - A user clicks on the 'Your institution' button on the Sign in menu. They are then presented with a list of the organizations in your `orgs` table. If an org has a Shibboleth entity id defined in the `org_identifiers` table then the system will call the local Shibboleth SP with the organization's entity id. The SP will then redirect the user to that organization's IdP. 
