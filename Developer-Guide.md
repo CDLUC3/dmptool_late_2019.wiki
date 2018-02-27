@@ -1,1 +1,2 @@
-- [Shibboleth Configuration](enabling-shibboleth)
+- [Translations](translations)
+- [Shibboleth Configuration](shibboleth- configuration)
