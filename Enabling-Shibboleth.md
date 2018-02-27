@@ -1,7 +1,7 @@
 ### Overview
 Enabling Shibboleth will require coordination between your site administrators and IT staff. The basic setup involves the installation of a Shibboleth Service Provider (SP), configuration of the application and updates to your organization records to identify their Shibboleth Identity Providers (IdP). 
 
-Caveat: DMPTool belongs to the InCommon Federation and its [Research and Scholarship](https://spaces.internet2.edu/display/InCFederation/Research+and+Scholarship+Attribute+Bundle). This affiliation guarantees that we receive the following metadata from participating institutions:
+**Caveat:** DMPTool belongs to the InCommon Federation and its [Research and Scholarship](https://spaces.internet2.edu/display/InCFederation/Research+and+Scholarship+Attribute+Bundle). This affiliation guarantees that we receive the following metadata from participating institutions:
 * Shib_Identity_Provider (e.g. urn:mace:incommon:university.edu)
 * displayName (e.g. John Doe)
 * givenName (e.g. John)
