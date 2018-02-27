@@ -7,6 +7,7 @@ We can not support the installation or configuration of your local Shibboleth SP
 * eppn (e.g. John.Doe-university.edu@university.edu)
 * mail (e.g. john.doe@university.edu)
 * Shib_Identity_Provider (e.g. urn:mace:incommon:university.edu)
+
 The following metadata is often provided, but not guaranteed. The system will use it when creating new accounts if available:
 * displayName (e.g. John Doe)
 * givenName (e.g. John)
