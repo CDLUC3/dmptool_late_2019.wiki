@@ -3,7 +3,7 @@ Enabling Shibboleth will require coordination between your site administrators a
 
 We can not support the installation or configuration of your local Shibboleth SP or IdP. You will need to work with your local IT department to manage these applications.
 
-**Caveat:** DMPTool belongs to the InCommon Federation and its [Research and Scholarship](https://spaces.internet2.edu/display/InCFederation/Research+and+Scholarship+Attribute+Bundle). This affiliation guarantees that we receive the following metadata from participating institutions:
+**Caveat:** DMPTool belongs to the [InCommon Federation](https://www.incommon.org/federation/) and its [Research and Scholarship](https://spaces.internet2.edu/display/InCFederation/Research+and+Scholarship+Attribute+Bundle). This affiliation guarantees that we receive the following metadata from participating institutions:
 * Shib_Identity_Provider (e.g. urn:mace:incommon:university.edu)
 * displayName (e.g. John Doe)
 * givenName (e.g. John)
