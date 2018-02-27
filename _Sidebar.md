@@ -11,8 +11,9 @@
     - [Funder template themes](https://github.com/cdluc3/dmp/wiki/funder-template-themes)       
 7. [Glossary](https://github.com/cdluc3/dmp/wiki/glossary)
 
-[Developer guide](https://github.com/cdluc3/dmp/wiki/Developer-Guide)   
-- [Translations](https://github.com/cdluc3/dmp/wiki/translations)   
+[Developer guide](https://github.com/cdluc3/dmptool/wiki/Developer-Guide)   
+- [Translations](https://github.com/cdluc3/dmptool/wiki/translations)   
+- [Shibboleth configuration](https://github.com/cdluc3/dmptool/wiki/shibboleth-configuration)
 
 [Steering committee](https://github.com/cdluc3/dmp/wiki/Steering-Committee)   
 - [Meeting agendas](https://github.com/cdluc3/dmp/wiki/meeting-agendas)   
