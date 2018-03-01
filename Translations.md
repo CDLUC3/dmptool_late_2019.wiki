@@ -7,7 +7,7 @@ The DMPTool (and DMPRoadmap in general) use the FastGettext gem for managing int
 * Do not translate any text contained in the `%{}` placeholders. They are associated with variables defined elsewhere in the system. For example `You are now a member of %{organization_name} organization` will be replaced with `You are now a member of University of Somewhere organization`. 
 
 **HTML markup**
-Do not remove any HTML you may see in the translatable text. For example, do not remove the HTML list tags `<ol>` and `<li>` found in `Steps to login:<ol><li>Click on the 'Sign in' link</li><li>Select the appropriate option</li></ol>`
+* Do not remove any HTML you may see in the translatable text. For example, do not remove the HTML list tags `<ol>` and `<li>` found in `Steps to login:<ol><li>Click on the 'Sign in' link</li><li>Select the appropriate option</li></ol>`
 
 **Remove the fuzzy comment:**
 * DMPRoadmap also makes use of an online translation tool call Pootle which, when downloaded and merged with the codebase, adds some markup to identify translations that it has made automatically (without user intervention). If a translation is preceded by a `#, fuzzy` comment, then it will not be used by the application. You will need to remove the comment and confirm/fix the automatically generated translation
