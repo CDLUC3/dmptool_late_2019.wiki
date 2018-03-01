@@ -17,6 +17,17 @@ msgid " Share note"
 msgstr "Partager la note"
 ```
 
+## How to translate
+
+All translatable text will appear in you language's `config/locale/[language code]/app.po` file. Open this file and start translating. Be sure to leave the 'msgid' value as is and add your translation to the matching 'msgstr' entry. Here is a sample of entries in the 'es' translation file.
+```yaml
+msgid "A pertinent ID as determined by the funder and/or organisation."
+msgstr "El ID tal como lo determinó la institución u organismo financiador."
+
+msgid "A required setting has not been provided"
+msgstr "No se ha indicado un valor obligatorio"
+```
+
 ## Steps to translate:
 1. Fork this repository and create a new branch for your translations (e.g. ja-translations)
 2. Run the rake task to ensure that all of the most recent translatable text is identified `bundle exec rake gettext:find`
