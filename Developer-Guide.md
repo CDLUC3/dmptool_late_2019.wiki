@@ -1,3 +1,3 @@
 - [Shibboleth Configuration](shibboleth-configuration)
-
-See the DMPRoadmap developer guide for more details on contributing to the core codebase
+- [Translations](https://github.com/DMPRoadmap/roadmap/wiki/Translations)
+- See the [DMPRoadmap Developer Guide](https://github.com/DMPRoadmap/roadmap/wiki/Developer-guide) for information specific to the underlying DMPRoadmap codebase
