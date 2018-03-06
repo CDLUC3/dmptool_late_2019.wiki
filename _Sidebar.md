@@ -12,7 +12,6 @@
 7. [Glossary](https://github.com/cdluc3/dmptool/wiki/glossary)
 
 [Developer guide](https://github.com/cdluc3/dmptool/wiki/Developer-Guide)   
-- [Translations](https://github.com/cdluc3/dmptool/wiki/translations)   
 - [Shibboleth configuration](https://github.com/cdluc3/dmptool/wiki/shibboleth-configuration)
 
 [Steering committee](https://github.com/cdluc3/dmptool/wiki/Steering-Committee)   
