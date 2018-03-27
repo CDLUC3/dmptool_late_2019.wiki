@@ -1,4 +1,28 @@
 
+## 2018-03-28
+**Outreach**
+* new marketing materials to mail in May
+* updating generic slides, poster
+* upcoming visits to: UCR, UCSB, NCEAS/DataONE, CalPoly (23-27 Apr)
+
+**Post-launch feedback**
+* Usersnap and usability testing
+* institutional templates and guidance migration issues
+* people like it!
+* anything else?
+* for admins: blog post (asap) and webinar (May)
+
+**Roadmap/DMPTool development**
+* 2 week sprint schedule, regular releases, release notes (how to report?)
+* triage issues reported in DMPTool Github; some work is core Roadmap, some is custom DMPTool
+* updating/adding translations
+* DMPonline subscription model implementation
+
+**Machine-actionable DMPs**
+* planning meetings for NSF EAGER grant
+* [DataONE webinar recording](https://www.dataone.org/webinars/data-management-plans-20-helping-you-manage-your-data)
+* RDA WGs progress
+
 ## 2018-02-28
 
 **Outreach**   
