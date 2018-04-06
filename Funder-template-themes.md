@@ -1,4 +1,4 @@
-A comprehensive inventory of funder template themes is coming soon. For now, the following funder templates should provide direction for [creating themed guidance](creating-guidance). And for reference consult the complete list of 14 [themes](themes).
+A comprehensive inventory of funder template themes is coming soon. For now, the following funder templates provide some direction for [creating themed guidance](creating-guidance). And for reference consult the complete list of 14 [themes](themes).
 
 ### National Science Foundation (NSF): Generic
 | **Section no.** | **Section** |  **Theme** |
