@@ -6,7 +6,7 @@
 
 **Roadmap/DMPTool development** 
 * refactored templates area and Ruby upgrade - major work to be released this week
-* release includes first external contribution from DMP OPIDOR [release notes](https://github.com/DMPRoadmap/roadmap/releases/tag/v1.1.0)
+* release includes first external contribution from DMP OPIDOR [(release notes)](https://github.com/DMPRoadmap/roadmap/releases/tag/v1.1.0)
 * post release user testing (call to action!)
 * 2 more sprints to clean up some post MVP backlog issues
 * Arctic Data Center template in prep
@@ -16,7 +16,7 @@
 * data dumps from BCO-DMO and UC Gump Field Station
 * prototype planning; draft soon
 * [RDA Common Standards WG](https://www.rd-alliance.org/groups/dmp-common-standards-wg)
-* 10 Simple Rules for maDMPs revision submitted to PLOS [preprint](http://doi.org/10.5281/zenodo.1172673)
+* 10 Simple Rules for maDMPs revision submitted to PLOS [(preprint)](http://doi.org/10.5281/zenodo.1172673)
 
 ## 2018-03-28
 **Outreach**
