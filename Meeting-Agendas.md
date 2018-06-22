@@ -1,3 +1,23 @@
+## 2018-06-27
+**Outreach**
+* conference reports: Dataverse...
+* upcoming conferences: 16 Jul [DUG/ESIP](https://www.dataone.org/dataone-users-group/2018-meeting), 30 Jul-3 Aug [FSCI@UCSD](https://www.force11.org/fsci)
+* admin webinar 18 Jul: [Register here](https://ucop.zoom.us/meeting/register/1ea65b2a59d477a47510d14dfea9e911)
+* maDMP blog series: join the Twitter marketing campaign next week
+
+**Roadmap/DMPTool development** 
+* we have translations! well, one with more soon
+* Guidance and themes: admin feedback to continue allowing multiple themes
+* Dev resources reduced temporarily: maintenance and more dev community outreach 
+
+**Machine-actionable DMPs**
+* blog series to generate more community discussion
+* data dumps from BCO-DMO and UC Gump Field Station
+* prototype planning; draft soon
+* [RDA Common Standards WG](https://www.rd-alliance.org/groups/dmp-common-standards-wg)
+* 10 Simple Rules for maDMPs rejected by PLOS [(preprint)](http://doi.org/10.5281/zenodo.1172673); reformatting it now
+
+
 ## 2018-05-30
 **Outreach**
 * new marketing materials on the way
