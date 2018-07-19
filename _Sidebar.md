@@ -10,6 +10,7 @@
 6. [Themes](https://github.com/cdluc3/dmptool/wiki/themes)   
     - [Funder template themes](https://github.com/cdluc3/dmptool/wiki/funder-template-themes)       
 7. [Glossary](https://github.com/cdluc3/dmptool/wiki/glossary)
+8. [Webinars](https://github.com/cdluc3/dmptool/wiki/webinars)
 
 [Developer guide](https://github.com/cdluc3/dmptool/wiki/Developer-Guide)   
 - [Shibboleth configuration](https://github.com/cdluc3/dmptool/wiki/shibboleth-configuration)
