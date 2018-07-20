@@ -1,3 +1,21 @@
+## 2018-07-25
+**Outreach**
+* [admin webinar recording](https://vimeo.com/280749428)
+* marketing materials ([last call for orders](https://tinyurl.com/DMPtoolSupplies))
+* conference reports
+* upcoming conferences 30 Jul-3 Aug [FSCI@UCSD](https://www.force11.org/fsci), 10-14 Dec [AGU in DC](https://fallmeeting.agu.org/2018/welcome/)
+
+**Roadmap/DMPTool development** 
+* [new release](https://github.com/DMPRoadmap/roadmap/releases/tag/v1.1.4) this week: changes to request feedback emails, multiple themes for guidance
+* documentation and community outreach
+
+**Machine-actionable DMPs**
+* maDMP blog series: thanks for promoting! next installment early Aug 
+* data dumps from BCO-DMO and UC Gump Field Station, NSF API
+* prototype planning; draft soon (NSF report and AGU proposal)
+* [RDA Common Standards WG](https://www.rd-alliance.org/groups/dmp-common-standards-wg)
+
+
 ## 2018-06-27
 **Outreach**
 * conference reports: Dataverse...
