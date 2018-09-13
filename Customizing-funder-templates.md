@@ -36,4 +36,4 @@ When a funder template is updated by a DMPTool Administrator, any customizations
 
 This is a good opportunity to review your customizations to make sure everything is still relevant. The funder may have changed questions or sections so examples, guidance, or additional sections may need revision. Once you are satisfied that everything is in order, click "Publish" in the Actions menu so the customizations will appear on the funder template.
 
-A future enhancement for the near term: we plan to add email alerts and/or a notifications panel to alert you to changes in funder templates. We welcome your feedback about this and any other enhancement requests via [GitHub Issues](https://github.com/CDLUC3/dmp/issues).
+![Customizable templates](https://github.com/CDLUC3/dmp/blob/master/docs/screenshots/transfer-customization.png?raw=true)
