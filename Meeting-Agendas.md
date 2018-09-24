@@ -1,6 +1,6 @@
 ## 2018-09-26
 **Outreach**
-* UC Davis Institute of Transportation Studies workshop for DOT policy 20 Sept
+* UC Davis Institute of Transportation Studies workshop for DOT policy (20 Sept [recording](https://ncst.ucdavis.edu/research/data-management/))
 * Japan, National Institute of Informatics 4 Oct
 * conference reports & upcoming events (10-14 Dec [AGU in DC](https://fallmeeting.agu.org/2018/welcome/)...)
 * maDMPs "10 principles" poster for Force11 & RDA
