@@ -1,3 +1,22 @@
+## 2018-09-26
+**Outreach**
+* UC Davis Institute of Transportation Studies workshop for DOT policy 20 Sept
+* Japan, National Institute of Informatics 4 Oct
+* conference reports & upcoming events (10-14 Dec [AGU in DC](https://fallmeeting.agu.org/2018/welcome/)...)
+* maDMPs "10 principles" poster for Force11 & RDA
+
+**Roadmap/DMPTool development**
+* DMPTool institutional branding redesign, responsive public pages (next release)
+* Roadmap release coming soon w/automated tests, data validation checks, improved usability, bug fixes
+* Updated development roadmap ([Roadmap wiki](https://github.com/DMPRoadmap/roadmap/wiki/Development-roadmap))
+
+**Machine-actionable DMPs**
+* [RDA Common Standards WG](https://www.rd-alliance.org/groups/dmp-common-standards-wg)
+* Datacite partnership
+* [latest blog](https://blog.dmptool.org/2018/08/20/machine-actionable-dmps-what-can-we-automate/) and another coming soon
+* recommendation to funders re automated notice of policy updates
+
+
 ## 2018-07-25
 **Outreach**
 * [admin webinar recording](https://vimeo.com/280749428)
