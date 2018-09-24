@@ -14,7 +14,7 @@
 * [RDA Common Standards WG](https://www.rd-alliance.org/groups/dmp-common-standards-wg)
 * Datacite partnership
 * [latest blog](https://blog.dmptool.org/2018/08/20/machine-actionable-dmps-what-can-we-automate/) and another coming soon
-* recommendation to funders re automated notice of policy updates
+* recommendation to funders re automated notice of policy updates (see [minor NSF template updates](https://blog.dmptool.org/2018/09/13/minor-nsf-template-updates-other-miscellanea/))
 
 
 ## 2018-07-25
