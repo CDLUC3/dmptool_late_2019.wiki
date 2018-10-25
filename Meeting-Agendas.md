@@ -1,3 +1,20 @@
+## 2018-10-31
+**Outreach**
+* [RDA Common Standards WG](https://www.rd-alliance.org/groups/dmp-common-standards-wg) session at RDA
+* maDMPs "10 principles" poster for RDA
+* conference reports & upcoming events (10-14 Dec [AGU in DC](https://fallmeeting.agu.org/2018/welcome/)...)
+
+**Roadmap/DMPTool development**
+* Major 2.0.0 release! ([release notes](https://github.com/DMPRoadmap/roadmap/releases/tag/v2.0.0), [blog](https://blog.dmptool.org/2018/10/23/roadmap-back-to-school-edition/)) 
+* DMPTool mobile-ready and institutional branding changes released to DMPTool first
+* Roadmap upgrade to follow in ca. 2 weeks
+
+**Machine-actionable DMPs**
+* next blog post forthcoming: "Common standards and PIDs"
+* stakeholder interviews about DMP systems & workflows
+* Datacite prototyping
+
+
 ## 2018-09-26
 **Outreach**
 * UC Davis Institute of Transportation Studies workshop for DOT policy (20 Sept [recording](https://ncst.ucdavis.edu/research/data-management/))
