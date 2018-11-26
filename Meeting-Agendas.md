@@ -1,3 +1,17 @@
+## 2018-11-28
+**Outreach**
+* conference reports & upcoming events (10-14 Dec [AGU in DC](https://fallmeeting.agu.org/2018/welcome/)...)
+
+**Roadmap/DMPTool development**
+* DMPTool stage ready for testing Roadmap 2.0 upgrade + additional refactoring work since then
+* testing help from partners
+
+**Machine-actionable DMPs**
+* DataCite work outlined: DOIs for DMPs and PIDs in DMPs
+* stakeholder interviews about DMP systems & workflows
+* [RDA DMP Common Standards WG](https://www.rd-alliance.org/groups/dmp-common-standards-wg) participation
+
+
 ## 2018-10-31
 **Outreach**
 * [RDA Common Standards WG](https://www.rd-alliance.org/groups/dmp-common-standards-wg) session at RDA
