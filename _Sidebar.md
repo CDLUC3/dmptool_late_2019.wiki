@@ -12,6 +12,8 @@
 7. [Glossary](https://github.com/cdluc3/dmptool/wiki/glossary)
 8. [Webinars](https://github.com/cdluc3/dmptool/wiki/webinars)
 
+[Translations](https://github.com/cdluc3/dmptool/wiki/Translations)
+
 [Developer guide](https://github.com/cdluc3/dmptool/wiki/Developer-Guide)   
 - [Shibboleth configuration](https://github.com/cdluc3/dmptool/wiki/shibboleth-configuration)
 
